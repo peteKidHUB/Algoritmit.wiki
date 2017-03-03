@@ -1,4 +1,4 @@
-Harjoitustyöohje
+**Harjoitustyöohje**
 
 Harjoitustyö on pakollinen ja se on suoritettava hyväksytysti
 
@@ -14,11 +14,11 @@ Toteutuskielen voi valita itse (C++, Python, Java, JS...)
 Harjoitustyöstä palautetaan dokumentaatio, joka on JAMK:in raportointiohjeen mukainen
 Kaikki työhön kuuluva koodi tulee olla mukana dokumentissa esimerkiksi liitteenä
 
-Spanning Tree -algoritmin toteutus:
+**Spanning Tree -algoritmin toteutus:**
 
 Toteuta Spanning Tree -algoritmi käyttäen jotain lyhimmän reitin hakualgoritmia. Demoa toimivuus siten, että kytkinverkossa kytkinten välisiä linkkejä katkeaa.
 
-Harjoitustyödokumentaation esimerkkirakenne
+**Harjoitustyödokumentaation esimerkkirakenne**
 
 Kansilehti
 Sisällysluettelo
